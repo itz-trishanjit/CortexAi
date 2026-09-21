@@ -605,8 +605,8 @@ Because the current application is a single-file HTML/CSS/JavaScript project wit
 ### Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd <YOUR_PROJECT_DIRECTORY>
+git clone https://github.com/noturtrishanjit/CortexAi.git
+cd CortexAi
 ```
 
 ### Run locally

@@ -798,4 +798,4 @@ If you fork or deploy the project, keep the same principle in mind.
 <p align="center">
   <strong>🧠 CortexAI</strong><br>
   <sub>Intelligent Study Companion • Class 5–12</sub>
-</p>ad@
+</p>
